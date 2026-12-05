@@ -1,0 +1,52 @@
+{
+  "models": [
+    {
+      "id": "rev-animated-mnn",
+      "name": "ReV Animated",
+      "file": "ReV_Animated-int8-block32-img2img.zip",
+      "url": "https://huggingface.co/Mouserat/ReV_Animated-mnn/resolve/9cabeed25ae11f71872a8a3bb5f750ed2412d8e0/ReV_Animated-int8-block32-img2img.zip",
+      "bytes": 1243133059,
+      "sha256": "735f71f0629a8a2ef3c76772cdb0fce0922ab86ecce4ac20901a4d7d492f0964",
+      "license": "CreativeML Open RAIL-M",
+      "licenseUrl": "https://huggingface.co/spaces/CompVis/stable-diffusion-license",
+      "baseModelUrl": "https://huggingface.co/s6yx/ReV_Animated",
+      "sourceRepo": "Mouserat/ReV_Animated-mnn"
+    },
+    {
+      "id": "anything-v30-f16",
+      "name": "Anything V3 (full precision)",
+      "file": "anything_v30.f16.gguf",
+      "url": "https://huggingface.co/mzwing/Anything-GGUF/resolve/main/anything_v30.f16.gguf",
+      "bytes": 1276678144,
+      "sha256": "f9bb0cf17949b1a163ff0b81385ce1bb40406a22811f3926b41e13716f32d16b",
+      "license": "CreativeML Open RAIL-M",
+      "licenseUrl": "https://huggingface.co/mzwing/Anything-GGUF",
+      "baseModelUrl": "https://huggingface.co/anything-v5/Anything-v5-prt",
+      "sourceRepo": "mzwing/Anything-GGUF"
+    },
+    {
+      "id": "anything-lcm-q8",
+      "name": "Anything LCM",
+      "file": "anything_v30-LCM.q8_0.gguf",
+      "url": "https://huggingface.co/mzwing/Anything-LCM-GGUF/resolve/main/anything_v30-LCM.q8_0.gguf",
+      "bytes": 1763576096,
+      "sha256": "150cdefb70a8b2a301591c770f28457b8f4bbd9b1c480cb54e36fe933319b7eb",
+      "license": "CreativeML Open RAIL-M",
+      "licenseUrl": "https://huggingface.co/mzwing/Anything-GGUF",
+      "baseModelUrl": "https://huggingface.co/anything-v5/Anything-v5-prt",
+      "sourceRepo": "mzwing/Anything-GGUF"
+    },
+    {
+      "id": "anything-xl-lightning-q4",
+      "name": "Anything XL Lightning",
+      "file": "AnythingXL-Lightning.q4_0.gguf",
+      "url": "https://huggingface.co/mzwing/AnythingXL-Lightning-GGUF/resolve/main/AnythingXL-Lightning.q4_0.gguf",
+      "bytes": 2584858432,
+      "sha256": "e231ebaea390030946047a0d8a1c08449bebba28547a6a44334fe4198b3fe333",
+      "license": "CreativeML Open RAIL-M",
+      "licenseUrl": "https://huggingface.co/mzwing/Anything-GGUF",
+      "baseModelUrl": "https://huggingface.co/anything-v5/Anything-v5-prt",
+      "sourceRepo": "mzwing/Anything-GGUF"
+    }
+  ]
+}
